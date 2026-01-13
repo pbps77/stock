@@ -12,7 +12,7 @@
 
 Claude Desktop 또는 Cursor와 같은 한국투자증권 MCP를 연결할 AI 도구를 설치해 주세요.
 
-## **KIS Open API 신청 및 설정**
+## ******  KIS Open API 신청 및 설정**
 
 1. 한국투자증권 **계좌 개설 및 ID 연결**
 2. 한국투자증권 홈페이지 or 앱에서 **Open API 서비스 신청**
